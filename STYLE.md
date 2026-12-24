@@ -53,6 +53,7 @@ Each section background uses a layered `background-image`:
 
 1. **SVG grain**: `feTurbulence` fractalNoise filter at `baseFrequency: 0.85`, rendered into a 200×200 tile, at 1.5–5% opacity depending on section. Adds tactility without pattern.
 2. **Radial glow**: A large soft `radial-gradient` positioned off-centre, suggesting a distant light source. Orange glow on project sections, blue glow on press and Terapet, nothing on contact (pure void).
+3. **Mezzotint seam**: Where navy meets black (`#terapet`, `#press`, `#articles`, `#archive` → the section below), the bottom 280px of the navy section dissolves into the black in stippled, organic grain rather than a hard cut, like the burr of a mezzotint plate. It is a `::after` filled with the next section's black and masked by an inline SVG filter: a vertical gradient, perturbed by low-frequency noise (the meandering edge) and fine noise (the grain), hard-thresholded so each pixel is fully navy or fully black. The mask is clear along its top row and solid along its bottom, so neither edge shows a seam.
 
 ---
 
